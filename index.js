@@ -4,7 +4,7 @@ const display = document.getElementById("display");
 
 testButton.addEventListener("click", () => {
   display.style.color = "green";
-  // display.innerHTML = "This is simple javaScript in action";
+  display.innerHTML = "This is simple javaScript in action";
 });
 
 
