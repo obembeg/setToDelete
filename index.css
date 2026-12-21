@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.git{
+    border: 5px solid rgba(255, 100, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    margin: 0 auto;
+    width: 50vw;
+    height: 200px;
+    color: red;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 40vh;
+}
