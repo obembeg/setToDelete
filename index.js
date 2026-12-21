@@ -7,6 +7,9 @@ testButton.addEventListener("click", () => {
   // display.innerHTML = "This is simple javaScript in action";
 });
 
+
+
+
 // const fullname = "Oyindamola"
 
 // console.log("Her full name is,",fullname)
